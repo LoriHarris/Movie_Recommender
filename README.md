@@ -13,7 +13,7 @@ A recommendation system that suggests movies based on your current mood and how 
 ## Installation
 
 1. Clone this repository:
-git clone https://github.com/loriharris/movie-recommender.git
+git clone https://github.com/LoriHarris/Movie_Recommender/
 cd movie-recommender
 
 markdown
