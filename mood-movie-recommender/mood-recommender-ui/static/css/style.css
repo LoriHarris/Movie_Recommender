@@ -1,0 +1,201 @@
+/* style.css - Custom styling for Mood Movie Recommender */
+
+/* Global Styles */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Mood Selection Styling */
+.mood-option label, 
+.preference-option label {
+    background-color: #f8f9fa;
+    border: 2px solid #dee2e6;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.mood-option label:hover, 
+.preference-option label:hover {
+    border-color: #adb5bd;
+    background-color: #e9ecef;
+}
+
+.mood-option label.selected, 
+.preference-option label.selected {
+    background-color: #e8f4ff;
+    border-color: #007bff;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mood-icon.fa-smile { color: #28a745; }
+.mood-icon.fa-frown { color: #6c757d; }
+.mood-icon.fa-grin-stars { color: #ffc107; }
+.mood-icon.fa-meh { color: #17a2b8; }
+.mood-icon.fa-grimace { color: #dc3545; }
+.mood-icon.fa-thinking { color: #6610f2; }
+.mood-icon.fa-heart { color: #e83e8c; }
+
+/* Card Styling */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.movie-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.movie-card .card-body {
+    flex-grow: 1;
+}
+
+/* Recommendation Page */
+.recommendations-header {
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.mood-journey {
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: inline-block;
+}
+
+.transition {
+    font-size: 24px;
+    color: #6c757d;
+}
+
+/* Movie Details Page */
+.movie-poster {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.movie-details {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.movie-title {
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+/* Profile Page */
+.mood-stats {
+    display: flex;
+    flex-direction: column;
+}
+
+.mood-stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.recommendation-item {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.recommendation-item:nth-child(2) { animation-delay: 0.1s; }
+.recommendation-item:nth-child(3) { animation-delay: 0.2s; }
+.recommendation-item:nth-child(4) { animation-delay: 0.3s; }
+.recommendation-item:nth-child(5) { animation-delay: 0.4s; }
+.recommendation-item:nth-child(6) { animation-delay: 0.5s; }
+
+/* Rating Stars */
+.stars {
+    color: #ffc107;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .recommendations-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .mood-journey {
+        padding: 10px;
+    }
+    
+    .transition {
+        font-size: 18px;
+    }
+    
+    .card-title {
+        font-size: 1.1rem;
+    }
+
+/* Target mood section styling */
+#target-mood-section {
+    animation: fadeIn 0.5s ease forwards;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: rgba(0, 123, 255, 0.05);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.target-mood-option label {
+    background-color: #f8f9fa;
+    border: 2px solid #dee2e6;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.target-mood-option label:hover {
+    border-color: #adb5bd;
+    background-color: #e9ecef;
+}
+
+.target-mood-option label.selected {
+    background-color: #e8f4ff;
+    border-color: #28a745;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Added styles for simplified UI */
+.form-select-lg {
+    padding: 12px;
+    font-size: 1.1rem;
+}
+
+#target-mood-section {
+    animation: fadeIn 0.3s ease;
+    padding: 20px;
+    margin-top: 10px;
+    background-color: rgba(0, 123, 255, 0.05);
+    border-radius: 12px;
+}
+}

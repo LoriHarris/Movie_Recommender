@@ -1,0 +1,107 @@
+movieId,mood_tags,title,dominant_mood,genres
+171011,relaxed|thoughtful,Planet Earth II (2016),thoughtful,Documentary
+159817,relaxed|thoughtful,Planet Earth (2006),thoughtful,Documentary
+318,sad|tense|thoughtful,"Shawshank Redemption, The (1994)",tense,Crime|Drama
+170705,sad|excited|tense|thoughtful,Band of Brothers (2001),sad,Action|Drama|War
+171495,,Cosmos,unknown,(no genres listed)
+858,sad|tense|thoughtful,"Godfather, The (1972)",tense,Crime|Drama
+179135,relaxed|thoughtful,Blue Planet II (2017),thoughtful,Documentary
+50,tense|thoughtful,"Usual Suspects, The (1995)",tense,Crime|Mystery|Thriller
+174551,happy|relaxed,Obsession (1965),happy,Comedy
+198185,sad|tense|thoughtful,Twin Peaks (1989),thoughtful,Drama|Mystery
+1221,sad|tense|thoughtful,"Godfather: Part II, The (1974)",tense,Crime|Drama
+163809,happy|sad|excited|relaxed|thoughtful,Over the Garden Wall (2013),excited,Adventure|Animation|Drama
+176601,,Black Mirror,unknown,(no genres listed)
+2019,sad|excited|relaxed|tense|thoughtful,Seven Samurai (Shichinin no samurai) (1954),excited,Action|Adventure|Drama
+147250,,The Adventures of Sherlock Holmes and Doctor Watson,unknown,(no genres listed)
+142115,relaxed|thoughtful,The Blue Planet (2001),thoughtful,Documentary
+527,sad|tense|thoughtful,Schindler's List (1993),sad,Drama|War
+1203,sad|thoughtful,12 Angry Men (1957),sad,Drama
+147124,relaxed|thoughtful,The Roosevelts: An Intimate History (2014),thoughtful,Documentary
+904,tense|thoughtful,Rear Window (1954),tense,Mystery|Thriller
+159819,relaxed|thoughtful,Life (2009),thoughtful,Documentary
+2959,sad|excited|tense|thoughtful,Fight Club (1999),tense,Action|Crime|Drama|Thriller
+1193,sad|thoughtful,One Flew Over the Cuckoo's Nest (1975),sad,Drama
+750,happy|sad|relaxed|tense|romantic,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),happy,Comedy|War
+5618,happy|excited|relaxed,Spirited Away (Sen to Chihiro no kamikakushi) (2001),excited,Adventure|Animation|Fantasy
+166024,,Whiplash (2013),unknown,(no genres listed)
+202439,happy|sad|relaxed|thoughtful,Parasite (2019),happy,Comedy|Drama
+912,sad|thoughtful|romantic,Casablanca (1942),romantic,Drama|Romance
+922,sad|tense|thoughtful|romantic,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),romantic,Drama|Film-Noir|Romance
+1212,tense|thoughtful,"Third Man, The (1949)",tense,Film-Noir|Mystery|Thriller
+44555,sad|tense|thoughtful|romantic,"Lives of Others, The (Das leben der Anderen) (2006)",romantic,Drama|Romance|Thriller
+172577,happy|excited|relaxed,Last Year's Snow Was Falling (1983),happy,Animation|Children|Comedy|Fantasy
+1178,sad|tense|thoughtful,Paths of Glory (1957),sad,Drama|War
+908,excited|relaxed|tense|thoughtful|romantic,North by Northwest (1959),tense,Action|Adventure|Mystery|Romance|Thriller
+3435,sad|tense|thoughtful,Double Indemnity (1944),tense,Crime|Drama|Film-Noir
+175981,sad|thoughtful,Twelve Angry Men (1954),sad,Drama
+296,happy|sad|relaxed|tense|thoughtful,Pulp Fiction (1994),tense,Comedy|Crime|Drama|Thriller
+182723,,Cosmos: A Spacetime Odissey,unknown,(no genres listed)
+100044,relaxed|thoughtful,Human Planet (2011),thoughtful,Documentary
+6016,sad|excited|relaxed|tense|thoughtful,City of God (Cidade de Deus) (2002),tense,Action|Adventure|Crime|Drama|Thriller
+1213,sad|tense|thoughtful,Goodfellas (1990),tense,Crime|Drama
+3030,excited|relaxed|tense,Yojimbo (1961),excited,Action|Adventure
+170777,happy|relaxed,There Once Was a Dog (1982),happy,Animation|Children|Comedy
+125211,,War and Peace (1965),unknown,(no genres listed)
+926,sad|thoughtful,All About Eve (1950),sad,Drama
+179173,happy|relaxed,Rabbit of Seville (1950),happy,Animation|Comedy
+146006,happy|relaxed|tense,High Rollers (1976),happy,Comedy|Crime
+58559,sad|excited|tense|thoughtful,"Dark Knight, The (2008)",excited,Action|Crime|Drama|IMAX
+930,tense|thoughtful|romantic,Notorious (1946),romantic,Film-Noir|Romance|Thriller
+1260,tense|thoughtful,M (1931),tense,Crime|Film-Noir|Thriller
+1284,tense|thoughtful,"Big Sleep, The (1946)",tense,Crime|Film-Noir|Mystery
+1252,tense|thoughtful,Chinatown (1974),tense,Crime|Film-Noir|Mystery|Thriller
+79132,sad|excited|tense|thoughtful,Inception (2010),tense,Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX
+26082,sad|thoughtful,Harakiri (Seppuku) (1962),sad,Drama
+2324,happy|sad|relaxed|tense|thoughtful|romantic,Life Is Beautiful (La Vita è bella) (1997),romantic,Comedy|Drama|Romance|War
+2571,excited|tense|thoughtful,"Matrix, The (1999)",excited,Action|Sci-Fi|Thriller
+913,tense|thoughtful,"Maltese Falcon, The (1941)",thoughtful,Film-Noir|Mystery
+950,happy|relaxed|tense,"Thin Man, The (1934)",happy,Comedy|Crime
+147290,sad|excited|relaxed|tense|thoughtful,Seventeen Moments in Spring (1973),sad,Adventure|Drama|War
+5971,happy|sad|excited|relaxed|thoughtful,My Neighbor Totoro (Tonari no Totoro) (1988),relaxed,Animation|Children|Drama|Fantasy
+147330,tense,Sherlock Holmes and Dr. Watson: Acquaintance (1979),tense,Crime
+593,tense,"Silence of the Lambs, The (1991)",tense,Crime|Horror|Thriller
+4226,tense|thoughtful,Memento (2000),tense,Mystery|Thriller
+1136,happy|excited|relaxed,Monty Python and the Holy Grail (1975),excited,Adventure|Comedy|Fantasy
+1207,sad|thoughtful,To Kill a Mockingbird (1962),sad,Drama
+1196,excited|relaxed|tense|thoughtful,Star Wars: Episode V - The Empire Strikes Back (1980),excited,Action|Adventure|Sci-Fi
+1234,happy|relaxed|tense,"Sting, The (1973)",happy,Comedy|Crime
+1217,sad|tense|thoughtful,Ran (1985),sad,Drama|War
+7926,sad|tense|thoughtful,High and Low (Tengoku to jigoku) (1963),tense,Crime|Drama|Film-Noir|Thriller
+169906,sad|tense|thoughtful,The Night Of (2016),tense,Crime|Drama
+1248,tense|thoughtful,Touch of Evil (1958),tense,Crime|Film-Noir|Thriller
+160718,happy|relaxed,Piper (2016),happy,Animation
+2329,sad|tense|thoughtful,American History X (1998),tense,Crime|Drama
+157373,happy|sad|relaxed|thoughtful,It's Such a Beautiful Day (2011),happy,Animation|Comedy|Drama
+3000,happy|sad|excited|relaxed|tense|thoughtful,Princess Mononoke (Mononoke-hime) (1997),excited,Action|Adventure|Animation|Drama|Fantasy
+112552,sad|thoughtful,Whiplash (2014),sad,Drama
+898,happy|sad|relaxed|thoughtful|romantic,"Philadelphia Story, The (1940)",romantic,Comedy|Drama|Romance
+26587,sad|tense|thoughtful|romantic,"Decalogue, The (Dekalog) (1989)",romantic,Crime|Drama|Romance
+127052,happy|relaxed|tense|romantic,Operation 'Y' & Other Shurik's Adventures (1965),romantic,Comedy|Crime|Romance
+1204,sad|excited|relaxed|tense|thoughtful,Lawrence of Arabia (1962),sad,Adventure|Drama|War
+81736,sad|thoughtful,Hamlet (Gamlet) (1964),sad,Drama
+1147,relaxed|thoughtful,When We Were Kings (1996),thoughtful,Documentary
+141818,happy|sad|excited|relaxed|thoughtful|romantic,Ordinary Miracle (1978),romantic,Comedy|Drama|Fantasy|Romance
+1172,sad|thoughtful,Cinema Paradiso (Nuovo cinema Paradiso) (1989),sad,Drama
+143511,relaxed|thoughtful,Human (2015),thoughtful,Documentary
+130374,relaxed|thoughtful,India's Daughter (2015),thoughtful,Documentary
+905,happy|relaxed|romantic,It Happened One Night (1934),romantic,Comedy|Romance
+135456,happy|excited|relaxed|tense|thoughtful,Ghost in the Shell: Stand Alone Complex - The Laughing Man (2005),excited,Action|Animation|Crime|Sci-Fi
+1201,excited|relaxed|tense,"Good, the Bad and the Ugly, The (Buono, il brutto, il cattivo, Il) (1966)",excited,Action|Adventure|Western
+1197,happy|excited|relaxed|tense|romantic,"Princess Bride, The (1987)",excited,Action|Adventure|Comedy|Fantasy|Romance
+147328,tense,The Adventures of Sherlock Holmes and Dr. Watson: Bloody Signature (1979),tense,Crime
+2920,sad|thoughtful|romantic,Children of Paradise (Les enfants du paradis) (1945),romantic,Drama|Romance
+1945,sad|tense|thoughtful,On the Waterfront (1954),tense,Crime|Drama
+1233,sad|excited|tense|thoughtful,"Boot, Das (Boat, The) (1981)",sad,Action|Drama|War
+5291,sad|tense|thoughtful,Rashomon (Rashômon) (1950),tense,Crime|Drama|Mystery
+3134,sad|tense|thoughtful,Grand Illusion (La grande illusion) (1937),sad,Drama|War
+131724,relaxed|thoughtful,The Jinx: The Life and Deaths of Robert Durst (2015),thoughtful,Documentary
+1148,happy|relaxed|tense,Wallace & Gromit: The Wrong Trousers (1993),happy,Animation|Children|Comedy|Crime
+92259,happy|sad|relaxed|thoughtful,Intouchables (2011),happy,Comedy|Drama
+27423,happy|excited|relaxed,"O Auto da Compadecida (Dog's Will, A) (2000)",happy,Adventure|Comedy
+159817,relaxed|thoughtful,Planet Earth (2006),thoughtful,Documentary
+169022,happy|relaxed,Classmates (2016),happy,Animation
+163809,happy|sad|excited|relaxed|thoughtful,Over the Garden Wall (2013),excited,Adventure|Animation|Drama
+142115,relaxed|thoughtful,The Blue Planet (2001),thoughtful,Documentary
+159819,relaxed|thoughtful,Life (2009),thoughtful,Documentary
+5618,happy|excited|relaxed,Spirited Away (Sen to Chihiro no kamikakushi) (2001),excited,Adventure|Animation|Fantasy

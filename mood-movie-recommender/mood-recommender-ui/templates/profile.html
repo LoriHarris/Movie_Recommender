@@ -1,0 +1,127 @@
+{% extends 'base.html' %}
+
+{% block title %}Your Profile{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Your Profile</h1>
+
+<div class="row">
+    <!-- User Statistics -->
+    <div class="col-md-4 mb-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-primary text-white">
+                <i class="fas fa-chart-pie me-2"></i> Your Mood Statistics
+            </div>
+            <div class="card-body">
+                <p class="text-muted small">Session started: {{ session_start }}</p>
+                
+                {% if mood_stats %}
+                    <h5 class="mt-4">Your Most Common Moods:</h5>
+                    <ul class="list-group list-group-flush">
+                        {% for mood, count in mood_stats %}
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                <span>
+                                    <i class="mood-icon fas 
+                                    {% if mood == 'happy' %}fa-smile text-success{% endif %}
+                                    {% if mood == 'sad' %}fa-frown text-primary{% endif %}
+                                    {% if mood == 'excited' %}fa-grin-stars text-warning{% endif %}
+                                    {% if mood == 'relaxed' %}fa-meh text-info{% endif %}
+                                    {% if mood == 'tense' %}fa-grimace text-danger{% endif %}
+                                    {% if mood == 'thoughtful' %}fa-thinking text-secondary{% endif %}
+                                    {% if mood == 'romantic' %}fa-heart text-danger{% endif %}
+                                    me-2"></i>
+                                    {{ mood|capitalize }}
+                                </span>
+                                <span class="badge bg-primary rounded-pill">{{ count }}</span>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p>No mood data yet.</p>
+                {% endif %}
+                
+                <div class="text-center mt-4">
+                    <a href="{{ url_for('index') }}" class="btn btn-outline-primary btn-sm">
+                        <i class="fas fa-plus me-1"></i> Add New Recommendations
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Recommendation History -->
+    <div class="col-md-8 mb-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-header bg-primary text-white">
+                <i class="fas fa-history me-2"></i> Your Recommendation History
+            </div>
+            <div class="card-body">
+                {% if history %}
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Mood</th>
+                                    <th>Preference</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for entry in history|reverse %}
+                                    <tr>
+                                        <td>{{ entry.timestamp }}</td>
+                                        <td>
+                                            <i class="mood-icon fas 
+                                            {% if entry.mood == 'happy' %}fa-smile text-success{% endif %}
+                                            {% if entry.mood == 'sad' %}fa-frown text-primary{% endif %}
+                                            {% if entry.mood == 'excited' %}fa-grin-stars text-warning{% endif %}
+                                            {% if entry.mood == 'relaxed' %}fa-meh text-info{% endif %}
+                                            {% if entry.mood == 'tense' %}fa-grimace text-danger{% endif %}
+                                            {% if entry.mood == 'thoughtful' %}fa-thinking text-secondary{% endif %}
+                                            {% if entry.mood == 'romantic' %}fa-heart text-danger{% endif %}
+                                            me-1"></i>
+                                            {{ entry.mood|capitalize }}
+                                        </td>
+                                        <td>
+                                            {% if entry.preference == 'maintain' %}
+                                                <span class="badge bg-info">Maintain</span>
+                                            {% elif entry.preference == 'change' %}
+                                                <span class="badge bg-success">Change</span>
+                                            {% elif entry.preference == 'intensify' %}
+                                                <span class="badge bg-warning text-dark">Intensify</span>
+                                            {% else %}
+                                                <span class="badge bg-secondary">Automatic</span>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                {% else %}
+                    <p class="text-center">No recommendation history yet.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Mood Insights -->
+<div class="row mt-3">
+    <div class="col-12">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <i class="fas fa-brain me-2"></i> Personalized Insights
+            </div>
+            <div class="card-body">
+                {% if history %}
+                    <p>Based on your history, you seem to be interested in {{ mood_stats[0][0]|capitalize if mood_stats else 'various' }} content.</p>
+                    <p>We'll use this information to improve your recommendations over time.</p>
+                {% else %}
+                    <p>Get recommendations to see personalized insights!</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

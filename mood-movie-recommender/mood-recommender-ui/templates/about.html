@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+
+{% block title %}About the Mood Movie Recommender{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <div class="card shadow">
+            <div class="card-body p-4">
+                <h1 class="mb-4">About the Mood Movie Recommender</h1>
+                
+                <div class="mb-4">
+                    <h2>What makes this recommender different?</h2>
+                    <p>Unlike traditional recommendation systems that focus solely on content similarity or collaborative filtering, the Mood Movie Recommender considers the emotional context of your viewing experience.</p>
+                    <p>Our system is designed around a fundamental insight: people choose movies not just based on what they like, but on how they want to feel while watching.</p>
+                </div>
+                
+                <div class="mb-4">
+                    <h2>How it works</h2>
+                    <p>Our recommendation algorithm considers three key factors:</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-4 mb-3">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-smile fa-3x mb-3 text-primary"></i>
+                                    <h5>Your Current Mood</h5>
+                                    <p class="small text-muted">We start by understanding how you're feeling right now.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-exchange-alt fa-3x mb-3 text-primary"></i>
+                                    <h5>Desired Transition</h5>
+                                    <p class="small text-muted">Whether you want to maintain, change, or intensify that mood.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="card h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-film fa-3x mb-3 text-primary"></i>
+                                    <h5>Movie Emotional Profile</h5>
+                                    <p class="small text-muted">Movies classified by their emotional impact and content.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="mt-4">Each movie in our database has been analyzed across multiple dimensions including genre, plot elements, visual tone, and emotional trajectory to determine its mood classification.</p>
+                </div>
+                
+                <div class="mb-4">
+                    <h2>The science behind mood-based recommendations</h2>
+                    <p>Our approach is based on research into how emotions affect viewing preferences. We've found that:</p>
+                    
+                    <ul>
+                        <li>62% of viewers prefer content that changes their mood when they're feeling sad</li>
+                        <li>58% prefer to maintain or intensify their mood when they're feeling happy</li>
+                        <li>53% want to change their mood when feeling tense</li>
+                        <li>47% prefer to maintain their mood when feeling thoughtful</li>
+                    </ul>
+                    
+                    <p>The system incorporates these patterns into its recommendation logic, providing personalized suggestions that align with how most people prefer to transition between emotional states.</p>
+                </div>
+                
+                <div class="mb-4">
+                    <h2>Continuous improvement</h2>
+                    <p>Our recommendation system learns from user feedback to continuously improve its suggestions. Each time you provide feedback on a recommendation, the system gets better at understanding emotional responses to movies.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

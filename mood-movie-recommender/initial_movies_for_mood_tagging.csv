@@ -1,0 +1,101 @@
+movieId,title,genres,avg_rating,num_ratings
+171011,Planet Earth II (2016),Documentary,4.483096085409253,1124
+159817,Planet Earth (2006),Documentary,4.464796794504865,1747
+318,"Shawshank Redemption, The (1994)",Crime|Drama,4.413576004516335,81482
+170705,Band of Brothers (2001),Action|Drama|War,4.398598820058997,1356
+171495,Cosmos,(no genres listed),4.3267148014440435,277
+858,"Godfather, The (1972)",Crime|Drama,4.324336165187245,52498
+179135,Blue Planet II (2017),Documentary,4.289833080424886,659
+50,"Usual Suspects, The (1995)",Crime|Mystery|Thriller,4.284353213163313,55366
+174551,Obsession (1965),Comedy,4.277777777777778,36
+198185,Twin Peaks (1989),Drama|Mystery,4.267361111111111,288
+1221,"Godfather: Part II, The (1974)",Crime|Drama,4.2617585117585115,34188
+163809,Over the Garden Wall (2013),Adventure|Animation|Drama,4.258241758241758,546
+176601,Black Mirror,(no genres listed),4.256578947368421,456
+2019,Seven Samurai (Shichinin no samurai) (1954),Action|Adventure|Drama,4.25476920775043,13367
+147250,The Adventures of Sherlock Holmes and Doctor Watson,(no genres listed),4.2517006802721085,147
+142115,The Blue Planet (2001),Documentary,4.24822695035461,564
+527,Schindler's List (1993),Drama|War,4.247579083279535,60411
+1203,12 Angry Men (1957),Drama,4.243014062405697,16569
+147124,The Roosevelts: An Intimate History (2014),Documentary,4.241379310344827,29
+904,Rear Window (1954),Mystery|Thriller,4.237947624243627,20162
+159819,Life (2009),Documentary,4.235807860262009,229
+2959,Fight Club (1999),Action|Crime|Drama|Thriller,4.228310618821568,58773
+1193,One Flew Over the Cuckoo's Nest (1975),Drama,4.2186616007543405,36058
+750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),Comedy|War,4.215804447106386,26714
+5618,Spirited Away (Sen to Chihiro no kamikakushi) (2001),Adventure|Animation|Fantasy,4.212267265284564,22719
+166024,Whiplash (2013),(no genres listed),4.210194174757282,1030
+202439,Parasite (2019),Comedy|Drama,4.209677419354839,496
+912,Casablanca (1942),Drama|Romance,4.206563778356267,26890
+922,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),Drama|Film-Noir|Romance,4.20650108577633,7368
+1212,"Third Man, The (1949)",Film-Noir|Mystery|Thriller,4.201487350569919,7194
+44555,"Lives of Others, The (Das leben der Anderen) (2006)",Drama|Romance|Thriller,4.200392285060477,9177
+172577,Last Year's Snow Was Falling (1983),Animation|Children|Comedy|Fantasy,4.2,165
+1178,Paths of Glory (1957),Drama|War,4.199341795956746,4254
+908,North by Northwest (1959),Action|Adventure|Mystery|Romance|Thriller,4.196617210682493,16850
+3435,Double Indemnity (1944),Crime|Drama|Film-Noir,4.194022945965951,5404
+175981,Twelve Angry Men (1954),Drama,4.193069306930693,101
+296,Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,4.188912039361382,79672
+182723,Cosmos: A Spacetime Odissey,(no genres listed),4.18848167539267,191
+100044,Human Planet (2011),Documentary,4.1871165644171775,326
+6016,City of God (Cidade de Deus) (2002),Action|Adventure|Crime|Drama|Thriller,4.18158741329044,19894
+1213,Goodfellas (1990),Crime|Drama,4.1805253650920005,32663
+3030,Yojimbo (1961),Action|Adventure,4.1791791791791795,3996
+170777,There Once Was a Dog (1982),Animation|Children|Comedy,4.178571428571429,322
+125211,War and Peace (1965),(no genres listed),4.175,20
+926,All About Eve (1950),Drama,4.169692186266772,5068
+179173,Rabbit of Seville (1950),Animation|Comedy,4.168269230769231,104
+146006,High Rollers (1976),Comedy|Crime,4.166666666666667,39
+58559,"Dark Knight, The (2008)",Action|Crime|Drama|IMAX,4.166538211421277,41519
+930,Notorious (1946),Film-Noir|Romance|Thriller,4.161201106282102,5062
+1260,M (1931),Crime|Film-Noir|Thriller,4.1606988783434,4636
+1284,"Big Sleep, The (1946)",Crime|Film-Noir|Mystery,4.159965034965035,5720
+1252,Chinatown (1974),Crime|Film-Noir|Mystery|Thriller,4.158633114773465,16929
+79132,Inception (2010),Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX,4.155508420105412,38895
+26082,Harakiri (Seppuku) (1962),Drama,4.15546218487395,714
+2324,Life Is Beautiful (La Vita è bella) (1997),Comedy|Drama|Romance|War,4.154341841841842,23976
+2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller,4.154099127610975,72674
+913,"Maltese Falcon, The (1941)",Film-Noir|Mystery,4.154075222321938,12257
+950,"Thin Man, The (1934)",Comedy|Crime,4.153254972875226,3318
+147290,Seventeen Moments in Spring (1973),Adventure|Drama|War,4.153225806451613,62
+5971,My Neighbor Totoro (Tonari no Totoro) (1988),Animation|Children|Drama|Fantasy,4.1524625267665956,9340
+147330,Sherlock Holmes and Dr. Watson: Acquaintance (1979),Crime,4.151785714285714,168
+593,"Silence of the Lambs, The (1991)",Crime|Horror|Thriller,4.151341616415071,74127
+4226,Memento (2000),Mystery|Thriller,4.1499575191163975,41195
+1136,Monty Python and the Holy Grail (1975),Adventure|Comedy|Fantasy,4.147655276621689,37723
+1207,To Kill a Mockingbird (1962),Drama,4.146440635556112,15986
+1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi,4.144122313069856,57361
+1234,"Sting, The (1973)",Comedy|Crime,4.142360446570973,15675
+1217,Ran (1985),Drama|War,4.142049808429118,5220
+7926,High and Low (Tengoku to jigoku) (1963),Crime|Drama|Film-Noir|Thriller,4.141857506361323,786
+169906,The Night Of (2016),Crime|Drama,4.1413276231263385,467
+1248,Touch of Evil (1958),Crime|Film-Noir|Thriller,4.141198424217293,4823
+160718,Piper (2016),Animation,4.140194489465154,1234
+2329,American History X (1998),Crime|Drama,4.1400006419103255,31157
+157373,It's Such a Beautiful Day (2011),Animation|Comedy|Drama,4.1395348837209305,129
+3000,Princess Mononoke (Mononoke-hime) (1997),Action|Adventure|Animation|Drama|Fantasy,4.138093788063338,13136
+112552,Whiplash (2014),Drama,4.137847750245997,11179
+898,"Philadelphia Story, The (1940)",Comedy|Drama|Romance,4.1377134943837515,6499
+26587,"Decalogue, The (Dekalog) (1989)",Crime|Drama|Romance,4.137667304015296,523
+127052,Operation 'Y' & Other Shurik's Adventures (1965),Comedy|Crime|Romance,4.136761487964989,457
+1204,Lawrence of Arabia (1962),Adventure|Drama|War,4.136035830866166,13173
+81736,Hamlet (Gamlet) (1964),Drama,4.135135135135135,37
+1147,When We Were Kings (1996),Documentary,4.132270693512305,3576
+141818,Ordinary Miracle (1978),Comedy|Drama|Fantasy|Romance,4.132231404958677,121
+1172,Cinema Paradiso (Nuovo cinema Paradiso) (1989),Drama,4.1310807952622675,9456
+143511,Human (2015),Documentary,4.130681818181818,88
+130374,India's Daughter (2015),Documentary,4.130434782608695,23
+905,It Happened One Night (1934),Comedy|Romance,4.130419661488523,4313
+135456,Ghost in the Shell: Stand Alone Complex - The Laughing Man (2005),Action|Animation|Crime|Sci-Fi,4.129716981132075,212
+1201,"Good, the Bad and the Ugly, The (Buono, il brutto, il cattivo, Il) (1966)",Action|Adventure|Western,4.129335976214073,18162
+1197,"Princess Bride, The (1987)",Action|Adventure|Comedy|Fantasy|Romance,4.129097007632781,37863
+147328,The Adventures of Sherlock Holmes and Dr. Watson: Bloody Signature (1979),Crime,4.128930817610063,159
+2920,Children of Paradise (Les enfants du paradis) (1945),Drama|Romance,4.127783155856728,1033
+1945,On the Waterfront (1954),Crime|Drama,4.127636054421768,5880
+1233,"Boot, Das (Boat, The) (1981)",Action|Drama|War,4.1270905474103,13573
+5291,Rashomon (Rashômon) (1950),Crime|Drama|Mystery,4.126879898326625,4721
+3134,Grand Illusion (La grande illusion) (1937),Drama|War,4.126436781609195,1653
+131724,The Jinx: The Life and Deaths of Robert Durst (2015),Documentary,4.126262626262626,891
+1148,Wallace & Gromit: The Wrong Trousers (1993),Animation|Children|Comedy|Crime,4.124787164374591,15270
+92259,Intouchables (2011),Comedy|Drama,4.124754805806199,12745
+27423,"O Auto da Compadecida (Dog's Will, A) (2000)",Adventure|Comedy,4.124260355029586,169

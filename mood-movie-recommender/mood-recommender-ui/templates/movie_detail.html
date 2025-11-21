@@ -1,0 +1,211 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ movie.title }} - Movie Details{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-10 offset-md-1">
+        <div class="movie-details shadow">
+            <h1 class="movie-title">{{ movie.title }}</h1>
+            
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="mb-3">
+                        <span class="badge rounded-pill bg-secondary me-2">
+                            <i class="mood-icon fas 
+                            {% if movie.mood == 'happy' %}fa-smile{% endif %}
+                            {% if movie.mood == 'sad' %}fa-frown{% endif %}
+                            {% if movie.mood == 'excited' %}fa-grin-stars{% endif %}
+                            {% if movie.mood == 'relaxed' %}fa-meh{% endif %}
+                            {% if movie.mood == 'tense' %}fa-grimace{% endif %}
+                            {% if movie.mood == 'thoughtful' %}fa-thinking{% endif %}
+                            {% if movie.mood == 'romantic' %}fa-heart{% endif %}
+                            me-1"></i>
+                            {{ movie.mood|capitalize }} Movie
+                        </span>
+                        
+                        {% if movie.rating is defined %}
+                            <span class="badge rounded-pill bg-warning text-dark">
+                                <i class="fas fa-star me-1"></i>
+                                {{ movie.rating }} / 5
+                            </span>
+                        {% endif %}
+                    </div>
+                    
+                    {% if movie.genres %}
+                        <div class="genres mb-4">
+                            {% for genre in movie.genres %}
+                                <span class="badge bg-light text-dark me-1 mb-1">{{ genre }}</span>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                    
+                    <div class="overview mb-4">
+                        <h5>Overview</h5>
+                        <p>{{ movie.overview }}</p>
+                    </div>
+                    
+                    <div class="mood-analysis mb-4">
+                        <h5>Mood Analysis</h5>
+                        <p>This movie is classified as a <strong>{{ movie.mood }}</strong> film based on its content, tone, and emotional impact.</p>
+                        
+                        <div class="mood-recommendation mt-3">
+                            <h6>When to watch this movie:</h6>
+                            <ul>
+                                {% if movie.mood == 'happy' %}
+                                    <li>When you want to maintain or enhance a good mood</li>
+                                    <li>When you're feeling down and want to feel better</li>
+                                    <li>For light entertainment and positive emotions</li>
+                                {% elif movie.mood == 'sad' %}
+                                    <li>When you want to process complex emotions</li>
+                                    <li>When you're in a reflective state of mind</li>
+                                    <li>For emotional catharsis</li>
+                                {% elif movie.mood == 'excited' %}
+                                    <li>When you want an adrenaline boost</li>
+                                    <li>When you need energizing entertainment</li>
+                                    <li>For an engaging, high-energy experience</li>
+                                {% elif movie.mood == 'relaxed' %}
+                                    <li>When you need to unwind and de-stress</li>
+                                    <li>When you want a calming viewing experience</li>
+                                    <li>For peaceful, low-intensity entertainment</li>
+                                {% elif movie.mood == 'tense' %}
+                                    <li>When you want to feel thrilled or on edge</li>
+                                    <li>When you seek suspenseful entertainment</li>
+                                    <li>For an intense viewing experience</li>
+                                {% elif movie.mood == 'thoughtful' %}
+                                    <li>When you want intellectual stimulation</li>
+                                    <li>When you're in a contemplative mood</li>
+                                    <li>For deep, meaningful viewing experiences</li>
+                                {% elif movie.mood == 'romantic' %}
+                                    <li>When you're feeling sentimental or romantic</li>
+                                    <li>When you want to enhance feelings of connection</li>
+                                    <li>For emotionally warm viewing experiences</li>
+                                {% endif %}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="text-center mb-4">
+                        <img src="https://via.placeholder.com/300x450?text=Movie+Poster" alt="{{ movie.title }} poster" class="movie-poster">
+                    </div>
+                    
+                    <div class="actions text-center">
+                        <a href="{{ url_for('index') }}" class="btn btn-outline-primary mb-2 w-100">
+                            <i class="fas fa-magic me-2"></i>Get New Recommendations
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Similar Movies Section -->
+            {% if similar_movies %}
+                <div id="similar-movies-section" class="mt-5">
+                    <h3 class="mb-4">Similar Movies You Might Enjoy</h3>
+                    <div class="row">
+                        {% for similar in similar_movies %}
+                            <div class="col-md-3 mb-3">
+                                <div class="card h-100 shadow-sm similar-movie-card">
+                                    <div class="card-body text-center">
+                                        <h6 class="card-title">{{ similar.title }}</h6>
+                                        <span class="badge rounded-pill bg-secondary mb-2">
+                                            <i class="mood-icon fas 
+                                            {% if similar.mood == 'happy' %}fa-smile{% endif %}
+                                            {% if similar.mood == 'sad' %}fa-frown{% endif %}
+                                            {% if similar.mood == 'excited' %}fa-grin-stars{% endif %}
+                                            {% if similar.mood == 'relaxed' %}fa-meh{% endif %}
+                                            {% if similar.mood == 'tense' %}fa-grimace{% endif %}
+                                            {% if similar.mood == 'thoughtful' %}fa-thinking{% endif %}
+                                            {% if similar.mood == 'romantic' %}fa-heart{% endif %}
+                                            me-1"></i>
+                                            {{ similar.mood|capitalize }}
+                                        </span>
+                                    </div>
+                                    <div class="card-footer bg-white">
+                                        <a href="{{ url_for('movie_detail', movie_id=similar.id) }}" class="btn btn-sm btn-outline-secondary w-100">View Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            {% endif %}
+            
+            <!-- User Feedback Section -->
+            <div class="mt-5 pt-3 border-top" id="feedback-section">
+                <div id="feedback-form">
+                    <h4>Did this recommendation match your mood expectations?</h4>
+                    <p class="text-muted">Your feedback helps improve our recommendation system</p>
+                    
+                    <form id="recommendation-feedback" data-movie-id="{{ movie.id }}">
+                        <div class="mb-3">
+                            <label class="form-label">How would you rate this movie?</label>
+                            <div class="rating-options">
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rating" id="rating-1" value="1">
+                                    <label class="form-check-label" for="rating-1">1 ⭐</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rating" id="rating-2" value="2">
+                                    <label class="form-check-label" for="rating-2">2 ⭐</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rating" id="rating-3" value="3">
+                                    <label class="form-check-label" for="rating-3">3 ⭐</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rating" id="rating-4" value="4">
+                                    <label class="form-check-label" for="rating-4">4 ⭐</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="rating" id="rating-5" value="5">
+                                    <label class="form-check-label" for="rating-5">5 ⭐</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Did this movie match the expected mood?</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="mood_match" id="mood-match-yes" value="yes">
+                                <label class="form-check-label" for="mood-match-yes">
+                                    Yes, it matched perfectly
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="mood_match" id="mood-match-somewhat" value="somewhat">
+                                <label class="form-check-label" for="mood-match-somewhat">
+                                    Somewhat matched
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="mood_match" id="mood-match-no" value="no">
+                                <label class="form-check-label" for="mood-match-no">
+                                    No, it didn't match
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="feedback-comments" class="form-label">Additional comments</label>
+                            <textarea class="form-control" id="feedback-comments" rows="3" placeholder="Any other thoughts about this recommendation?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane me-2"></i>Submit Feedback
+                        </button>
+                    </form>
+                </div>
+                
+                <div id="feedback-thank-you" style="display: none;">
+                    <div class="alert alert-success">
+                        <i class="fas fa-check-circle me-2"></i>
+                        Thank you for your feedback! We'll use it to improve future recommendations.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
