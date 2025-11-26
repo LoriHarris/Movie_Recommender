@@ -14,25 +14,20 @@ A recommendation system that suggests movies based on your current mood and how 
 
 1. Clone this repository:
 git clone https://github.com/LoriHarris/Movie_Recommender/
-cd movie-recommender
+    * cd movie-recommender
+    * cd mood-movie-recommender
+    * cd mood-recommender-ui
 
-markdown
-Copy code
 
 2. Install dependencies:
 pip install -r requirements.txt
 
-markdown
-Copy code
 
 3. Ensure you have the movie dataset:
-- Place `enhanced_mood_movies.csv` in the root directory
+    * Place `enhanced_mood_movies.csv` in the root directory
 
-4. Run the application:
-python app.py
+4. Run the application: python app.py
 
-markdown
-Copy code
 
 5. Access the web interface at: http://localhost:5000
 
